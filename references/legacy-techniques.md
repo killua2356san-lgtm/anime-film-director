@@ -30,7 +30,7 @@ Select one structure rather than forcing full blocks on every scene:
 
 1. **Full Blocks:** long story fights, transformations, and set pieces with many locks.
 2. **Numbered editorial-shot prose:** continuous camera takes with explicit boundaries; the duration follows the cut and action, not a fixed 1–3 second rule.
-3. **Micro-timeline:** default 0.03-second planning ticks inside editorial shots; the user does not need to request them separately.
+3. **Sampled micro-timeline:** automatic planning-package event boundaries and `HOLD` ranges on the 0.03-second grid inside editorial shots; the user does not need to request them separately.
 3. **Compact timeline:** acting, comedy, or a tight 10–25 second scene.
 4. **Compact three-part sports:** serve/start, rally, point for a 30–45 second sports scene.
 5. **POV:** the camera is the viewer and the viewer has a body, lens damage, and a final resting state.

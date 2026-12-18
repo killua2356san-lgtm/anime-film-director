@@ -8,7 +8,7 @@ import sys
 def main():
     root = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[1]
     errors = []
-    required = ["SKILL.md", "README.md", "references", "templates", "examples", "scripts"]
+    required = ["SKILL.md", "README.md", "references", "templates", "examples", "scripts", "docs/research"]
     for item in required:
         if not (root / item).exists():
             errors.append(f"missing required item: {item}")

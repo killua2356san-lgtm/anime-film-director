@@ -2,6 +2,10 @@
 
 Use these labels literally when a claim could be mistaken for a test result.
 
+## Verification date policy
+
+Product and model claims must carry the date they were checked and a source URL or source file. Recheck claims after 90 days. This release records the latest model/tool review as **2026-12-18**, with a planned recheck by **2027-03-18**. When a claim is older than that window or the source cannot be reopened, label the claim `UNVERIFIED OR UNCERTAIN` until it is checked again. A verification date covers the documentation page that was read; it does not verify account access, generation quality, timing adherence, native FPS, pricing, or an API schema.
+
 ## Labels
 
 - `PROFESSIONAL ANIMATION KNOWLEDGE`: general craft knowledge about animation, staging, cinematography, choreography, materials, editing, or sound.

@@ -45,7 +45,7 @@ For `ULTRA-FAST MICRO-CUT SAKUGA` and `EVENT-DENSE PHYSICS-DRIVEN SAKUGA`, add:
 | action blur | too many simultaneous camera and body moves | keep one dominant camera decision and one readable contact per shot |
 | weak ending | no final state | specify final spacing, pose, damage, light, and sound tail |
 | reference loses named events | source was summarized into broad shots | build a canon ledger, restore every event at its source time, and run the fidelity audit |
-| default 0.03-second planning becomes 3-second shots | shot, beat, and exposure units were conflated | keep an editorial cut list and add a separate enumerated 0.03-second micro-timeline |
+| sampled 0.03-second planning becomes 3-second shots | shot, beat, and exposure units were conflated | keep an editorial cut list and add separate sampled event ticks with explicit HOLD ranges |
 
 ## Take review
 

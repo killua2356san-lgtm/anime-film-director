@@ -1,4 +1,4 @@
-# Actual answered-turn record
+# Actual answered-turn record (recorded sample)
 
 ## Intake response received
 

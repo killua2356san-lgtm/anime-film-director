@@ -14,7 +14,7 @@ This skill turns an anime scene idea into a reviewable production package and a 
 1. Separate **sequence**, **editorial shots**, **micro-beats**, and **exposure ticks**. A beat changes intent, action, or consequence; an editorial shot is one continuous camera take between cuts; a micro-tick records the smallest planned motion state.
 2. Build geography before spectacle. Define a small location, an action axis, screen-left/right, landmarks, distances, and reachable surfaces.
 3. Describe body mechanics as cause and result: anticipation → initiation → acceleration → extension → contact → impact → follow-through → recoil → recovery.
-4. Treat traditional animation terms as visual direction. `On twos`, smear, impact frame, and hold describe the intended appearance; they do not prove that a video model will expose or execute individual drawings literally. The 0.03-second micro-timeline is always used as planning metadata.
+4. Treat traditional animation terms as visual direction. `On twos`, smear, impact frame, and hold describe the intended appearance; they do not prove that a video model will expose or execute individual drawings literally. The 0.03-second micro-timeline is a sampled planning record of event ticks and explicit HOLD ranges, not a row for every possible tick and not a required part of the model prompt.
 5. Give every editorial shot one dominant camera decision, one readable action, and one visible result. Always provide the separate micro-timeline required by the autonomous director contract.
 6. Select a rhythm mode and project FPS after intake. High-intensity action defaults to `ULTRA-FAST MICRO-CUT SAKUGA`: action shots are 0.125–0.50 seconds, converted to the selected project FPS. Use `EVENT-DENSE PHYSICS-DRIVEN SAKUGA` when uninterrupted force transfer needs more room. Use `STANDARD CINEMATIC` for setup, suspense, acting, geography, and aftermath. Never use a 1–3 second shot merely because it is easier to write.
 7. In Ultra-Fast and Event-Dense modes, separate shots, action beats, micro-actions, and frame events. Build the frame plan first, keep half-open frame ranges contiguous, and make every action shot carry a meaningful physical or visual change.
@@ -22,7 +22,7 @@ This skill turns an anime scene idea into a reviewable production package and a 
 9. Use positive visual instructions. Keep exact character counts, persistent damage, continuity locks, and a final-frame condition.
 10. Mark claims with the source labels in `references/source-status.md`. Never present a plan, prompt check, or product page as proof of generated quality.
 11. Do not invent current model limits. Read the relevant model/tool reference before choosing a workflow.
-12. Every scene invocation begins with the four-field interactive intake in `references/interactive-intake.md`. Use the host's question/choice tool (OpenCode: `question`) to display selectable presets and a free-text answer for each field, in order. Batch missing fields in one call when supported. Keep known answers; do not make the user repeat them. Skill maintenance is not a scene invocation.
+12. Every scene invocation begins with the four-field interactive intake in `references/interactive-intake.md`. Use the host's structured question/choice tool when available (OpenCode's tool is one example); otherwise use the documented text fallback. Display selectable presets and a free-text answer for each field, in order. Batch missing fields in one call when supported. Keep known answers; do not make the user repeat them. Skill maintenance is not a scene invocation.
 13. Do not start scene design, prompt writing, image prompting, or production routing while a required intake field is missing. Stop after the intake card and wait for the user's answers.
 14. After the intake gate, always produce an independent Nano Banana 3 Visual Style Prompt unless the user explicitly opts out in any clear wording or language. Use a complete still-image prompt describing general drawing, materials, palette, lighting, and identity locks; keep it separate from page layouts and Start/End compositions. Also produce any route-specific page, start/end, or reference-image prompts required by the selected route. Never treat an image prompt as a video prompt.
 15. If the user asks for generation, first deliver the package and preflight. Generation requires explicit authorization and available account/tool access.
@@ -31,35 +31,14 @@ This skill turns an anime scene idea into a reviewable production package and a 
 18. Optional creative rules are tools, not universal laws. Select the structure, camera personality, escalation pattern, silence beat, transformation staging, sports pattern, and film look that serve the scene; retain the core continuity, causality, timing, and evidence rules.
 19. Apply the autonomous director contract in `references/autonomous-director.md` after every intake. It automatically enables micro-timing, reference protection, model-aware adaptation, and research of named subjects.
 20. When a reference prompt or source sequence is supplied for extraction, reproduction, or comparison, activate `STRICT REFERENCE MODE` automatically. Preserve the reference as canon and set director freedom to zero unless the user grants it.
-21. Always build a frame-accurate timeline at the selected project FPS and a descriptive 0.03-second micro-timeline for motion states while keeping actual editorial cuts in a separate cut list. Supported project rates are 24, 25, 30, 48, 50, and 60 fps. Never call 0.03 seconds a rendered frame unless the actual output rate has been verified.
+21. Always build a frame-accurate timeline at the selected project FPS and, in the planning package, a sampled 0.03-second event-tick record with monotonic rows and explicit HOLD ranges. Keep actual editorial cuts separate. The sampled record must end at the requested duration and align event boundaries to the 0.03-second grid within tolerance. It is not required inside the Main Video Prompt sent to the model. Supported project rates are 24, 25, 30, 48, 50, and 60 fps. Never call 0.03 seconds a rendered frame unless the actual output rate has been verified.
 22. When a named existing character, place, tradition, object, or work is missing from the supplied material, research it with available web tools before designing. Do not ask the user to supply basic canon details unless research cannot resolve a material ambiguity.
 23. Never report a reference-derived prompt as complete or 100/100 until the reference fidelity audit passes for story, characters, choreography, timing, camera, visual language, audio, continuity, and model fit.
+24. Support `EXPRESS MODE` and `STAGED DELIVERY` as delivery choices, not intake fields. Express Mode compresses the planning package while retaining locks, the independent style prompt, the route-specific prompt, a compact shot/beat plan, and preflight. Staged Delivery presents the same work in ordered stages and pauses only when the user asks it to pause. Neither mode authorizes image or video generation.
 
 ## Reference routing
 
-Read only the references needed for the request, then combine them:
-
-| Need | Reference |
-|---|---|
-| Story, character, location, visual identity | `references/visual-storytelling.md` |
-| Anime drawing, sakuga, timing, smears, impact frames | `references/anime-animation.md` |
-| Fight logic, contact, force, props, continuity | `references/fight-choreography.md` |
-| Shot boundaries, lenses, movement, cuts, screen direction | `references/camera-editing.md` |
-| VFX, materials, lighting, sound, silence | `references/vfx-light-audio.md` |
-| Kling versions and Higgsfield tools | `references/models-and-tools.md` |
-| Prompt structures and timing language | `references/prompt-engineering.md` |
-| Failure diagnosis and one-change fixes | `references/diagnostics.md` |
-| Reusable forms | `references/templates.md` |
-| Evidence and uncertainty | `references/source-status.md` |
-| Four-question intake and retained context | `references/interactive-intake.md` |
-| Text, manga, frame, and reference-photo routing | `references/input-routes.md` |
-| Legacy structures, camera language, style library, sports, transformations, and repair patterns | `references/legacy-techniques.md` |
-| Reference reconstruction, fidelity audit, and 0.03-second micro-timing | `references/reference-reconstruction.md` |
-| Ultra-fast micro-cuts, frame timing, event density, and physics-driven sakuga | `references/micro-cut-sakuga.md` |
-| Adaptive project FPS, native generation FPS, delivery FPS, and exposure conversion | `references/adaptive-fps.md` |
-| Autonomous director defaults, canon research, and web-source handling | `references/autonomous-director.md` |
-| Full project knowledge and research provenance | `references/project-knowledge-map.md` |
-| Requested scene files, ZIP or document exports | `references/delivery-and-export.md` |
+Read only the references needed for the request, then combine them. Use the maintained routing index in `references/skill-routing-index.md`; historical research snapshots live in `docs/research/` and do not override the active contract below.
 
 ## Workflow
 
@@ -74,13 +53,19 @@ Present these four fields as interactive selection menus using `references/inter
 
 Read `references/interactive-intake.md` before collecting answers. Use its presets, custom-answer handling, and normalization rules. Prefill known answers as `retained from context`; ask only for missing fields or fields the user wants to change. The gate is complete when all four fields have a usable answer, including a preset that explicitly delegates a decision. A new scene must not inherit a previous scene's answers without a clear continuation request.
 
-When fields are missing, open the interactive menus and wait for answers before drafting. If the host has no interactive question tool, use the numbered text-menu fallback with a custom-answer option. Never claim clickable controls exist when only text was displayed.
+When fields are missing, open the host's structured menus and wait for answers before drafting. If no such tool exists, use the numbered text-menu fallback with a custom-answer option. Never claim clickable controls exist when only text was displayed.
 
 ### 2. Intake normalization
 
 Extract or choose: premise, duration, aspect ratio, model, input mode, characters, style, spoken language, intensity, ending, rhythm mode, and project timeline FPS. Default the model to Kling 4.5 Preview unless another model is explicitly named. Default project FPS to 24 only when unspecified; accept 25, 30, 48, 50, or 60. Record native generation FPS and delivery FPS separately and mark native FPS uncertain unless verified. Apply `references/autonomous-director.md` automatically. Research named characters and other known subjects when their description is absent. Infer `ULTRA-FAST MICRO-CUT SAKUGA` for high-intensity action unless the user selects another mode. State assumptions briefly instead of asking a new character-description question.
 
 Map the selected production route using `references/input-routes.md`. Preserve all user answers as locks for later outputs.
+
+Choose delivery depth from an explicit user request or the default full package:
+
+- `EXPRESS MODE`: keep the intake locks, assumptions, scene engine, independent Visual Style Prompt, route-specific prompt(s), compact shot/beat coverage, Main Video Prompt, and preflight. Omit expanded research and continuity tables unless they contain a route requirement.
+- `STAGED DELIVERY`: deliver `STAGE 1 — LOCKS AND SCENE ENGINE`, `STAGE 2 — VISUAL AND VIDEO PROMPTS`, and `STAGE 3 — QA AND EXPORT OPTIONS` in that order. Continue through the stages unless the user requests a pause; a stage boundary is not a generation approval.
+- Full package: use the complete delivery order below.
 
 ### 3. Scene engine
 
@@ -94,7 +79,7 @@ Write one sentence each for:
 
 ### 4. Design package
 
-Create a canon or character dossier, location map, style lock, continuity ledger, beat grid, editorial cut list, and 0.03-second micro-timeline on every completed intake. For Ultra-Fast or Event-Dense action also create a frame-accurate timeline, micro-shot list, secondary animation map, physical state continuity, camera-physics map, and impact/smear schedule. Keep all units separate.
+Create a canon or character dossier, location map, style lock, continuity ledger, beat grid, editorial cut list, and sampled 0.03-second event-tick record in the planning package on every completed intake. Keep the sampled record separate from the Main Video Prompt. For Ultra-Fast or Event-Dense action also create a frame-accurate timeline, micro-shot list, secondary animation map, physical state continuity, camera-physics map, and impact/smear schedule. Keep all units separate.
 
 ### 5. Route-specific visual development
 
@@ -105,7 +90,7 @@ Create a canon or character dossier, location map, style lock, continuity ledger
 
 ### 6. Shot engineering
 
-For every editorial shot specify exact in/out time, purpose, framing, physical camera position, lens effect, camera path, screen direction, body action, contact or non-contact, impact/smear/hold timing, environmental result, sound, and the next continuity state. In Ultra-Fast or Event-Dense mode, specify start/end frames, frame duration, secondary animation, force transfer, material response, and transition. In micro-timing mode, also specify the changed state at each 0.03-second tick or an explicitly enumerated unchanged hold range.
+For every editorial shot specify exact in/out time, purpose, framing, physical camera position, lens effect, camera path, screen direction, body action, contact or non-contact, impact/smear/hold timing, environmental result, sound, and the next continuity state. In Ultra-Fast or Event-Dense mode, specify start/end frames, frame duration, secondary animation, force transfer, material response, and transition. In sampled micro-timing mode, record event ticks and HOLD ranges instead of expanding every 0.03-second interval into a separate row.
 
 ### 7. Model prompt
 
@@ -117,7 +102,7 @@ Run `python3 scripts/validate_prompt.py <prompt> --seconds N --fps PROJECT_FPS -
 
 ### 9. Delivery
 
-Return, in this order:
+Return the selected mode in this order. Express Mode uses its compact list; Staged Delivery uses the three stage headings; Full Package uses every item:
 
 1. completed intake and retained context;
 2. assumptions, selected model/input, and route;
@@ -125,7 +110,7 @@ Return, in this order:
 4. canon/research dossier and source confidence when named subjects or references require them;
 5. Nano Banana 3 Visual Style Prompt, unless the user explicitly opted out;
 6. route-specific image prompts, if required;
-7. cut shot list, beat grid, and 0.03-second micro-timeline;
+7. cut shot list, beat grid, sampled micro-timeline, and frame-accurate timeline when the selected rhythm requires it;
 8. independent video prompt in a copyable block;
 9. preflight result, reference fidelity audit, research sources, and remaining risks;
 10. draft review plan and one-change repairs, without claiming a draft exists.
@@ -140,6 +125,8 @@ Every item in the delivery order is shown inline in its own labelled fenced bloc
 - **Prompt repair:** identify one primary failure, propose one targeted line or block change, and define the verification check.
 - **Storyboard route:** key images and their functions, with a clear statement that images do not prove motion timing.
 - **Interactive intake:** four selection menus with presets and free-text answers; retained answers carried forward, production blocked until the intake is complete.
+- **Express Mode:** compact inline package with the same intake locks, route prompt, style prompt, shot/beat coverage, and preflight.
+- **Staged Delivery:** three ordered delivery stages; stage boundaries never imply that media was generated or that approval was granted.
 
 ## Evidence boundary
 

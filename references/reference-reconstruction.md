@@ -14,7 +14,7 @@ Before drafting, extract one row for every reference item:
 
 | ID | Source time | Canon item | Type | Required output location | Status |
 |---|---:|---|---|---|---|
-| C-001 | 0.00–0.03 | first visible action | action | micro-timeline and prompt | pending |
+| C-001 | 0.00–0.03 | first visible action | action | sampled micro-timeline and prompt | pending |
 
 At minimum, inventory the story intent and ending; every named character and exact identity detail; exact character count; location landmarks and geography; named techniques, props, transformations, and reveals; actions, reactions, contacts, non-contacts, and consequences; camera position, lens effect, movement, transition, and cut; lighting and colour changes; audio source, sound event, silence, and spatial cue; persistent damage, clothing, hair, debris, and prop state; and negative constraints.
 
@@ -29,27 +29,26 @@ Do not use one word for four different units:
 3. **Micro-beat:** one change of intent, pose, force, camera state, cloth state, background state, or effect state.
 4. **Exposure tick:** the planning interval used to inspect motion and drawing detail.
 
-The user's request for a `0.03 s` shot means **frame-granular preparation**, unless the user explicitly asks for visible cuts every 0.03 seconds. Do not turn every exposure tick into a destructive editorial cut by default. Label the table `MICRO-TIMELINE / 0.03 s TICKS` and keep actual cuts in a separate `CUT SHOT LIST`.
+The user's request for a `0.03 s` shot means **frame-granular preparation**, unless the user explicitly asks for visible cuts every 0.03 seconds. Do not turn every exposure tick into a destructive editorial cut by default. Label the planning table `MICRO-TIMELINE / SAMPLED EVENT TICKS` and keep actual cuts in a separate `CUT SHOT LIST`. The sampled table is not required inside the Main Video Prompt sent to a model.
 
-## 0.03-second timing contract
+## Sampled 0.03-second timing contract
 
 Micro-timing mode is active by default on every completed intake. When it is active:
 
-- create a time grid at `0.00, 0.03, 0.06, 0.09...` until the requested duration;
-- at every tick record what changes: body pose, cloth/hair follow-through, debris, background motion, camera position, focus, light, effect path, sound onset, or continuity state;
-- carry unchanged state forward explicitly with `HOLD` rather than silently skipping it;
-- preserve anticipation, initiation, acceleration, contact, impact, follow-through, recoil, and recovery across consecutive ticks;
-- place every reference event at its original time, map it to the nearest tick, and record the original time beside it;
-- use grouped tick ranges only when the state is truly unchanged, and list the individual tick boundaries in the range header;
+- sample event boundaries at `0.00, 0.03, 0.06, 0.09...` when an event, contact, impact, direction change, audio onset, or continuity change occurs;
+- record unchanged intervals as explicit `HOLD` ranges rather than writing every possible tick;
+- preserve anticipation, initiation, acceleration, contact, impact, follow-through, recoil, and recovery across consecutive sampled rows;
+- place every reference event at its original time, map it to the nearest sampled boundary, and record the original time beside it when it differs;
+- require monotonic, contiguous rows from 0 to the requested duration. Each non-final boundary aligns to the 0.03-second grid within the validator tolerance; the final boundary equals the requested duration;
 - never replace a reference action with a broad 1–3 second summary such as “they fight” or “the camera tracks them.”
 
-At 24 fps, one rendered frame is approximately `0.041667 s`; at 30 fps it is approximately `0.033333 s`. Therefore `0.03 s` is a planning resolution, not a claim that a 24 fps model can expose a new rendered frame at that interval. If literal frame control is unavailable, preserve the 0.03 s micro-timeline as directing metadata and state the limitation.
+At 24 fps, one rendered frame is approximately `0.041667 s`; at 30 fps it is approximately `0.033333 s`. Therefore `0.03 s` is a planning resolution, not a claim that a 24 fps model can expose a new rendered frame at that interval. Keep display-frame timing in the frame-accurate timeline and keep sampled 0.03-second rows in the planning package. Do not put the sampled table into the model prompt unless the selected model route explicitly benefits from it.
 
 ## Editorial cut rules
 
 - An editorial shot may be longer than one micro-tick when the camera remains continuous.
 - Do not choose 1–3 second shots as a default. Choose boundaries from the reference's actual cuts, camera changes, or meaningful staging changes.
-- A 3-second reference interval must be expanded into its micro-timeline; it must not become one undifferentiated shot card.
+- A 3-second reference interval must be represented by its event ticks and explicit HOLD ranges; it must not become one undifferentiated shot card.
 - If the reference has no visible cut, keep one editorial shot and subdivide its internal motion into micro-beats/ticks.
 - If the reference has a cut, preserve the cut time even when the model route needs separate renders.
 

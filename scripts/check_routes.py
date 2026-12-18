@@ -26,7 +26,7 @@ def main():
             errors += 1
             continue
         result = subprocess.run(
-            [sys.executable, str(validator), str(prompt), "--seconds", str(seconds)],
+            [sys.executable, str(validator), str(prompt), "--main-prompt", "--seconds", str(seconds)],
             text=True,
             capture_output=True,
         )
@@ -37,7 +37,7 @@ def main():
                 print(result.stderr, end="")
             errors += 1
         result = subprocess.run(
-            [sys.executable, str(semantic), str(prompt)],
+            [sys.executable, str(semantic), str(prompt), "--seconds", str(seconds)],
             text=True,
             capture_output=True,
         )

@@ -1,0 +1,106 @@
+SCENE CONTEXT
+10-second Kling 4.5 Preview package. Exactly two characters. 0.00–10.00 seconds with no gaps.
+
+CHARACTERS
+Exactly two characters with stable identity and continuity.
+
+LOCATION MAP
+A mapped action axis with fixed screen-left and screen-right geography.
+
+FIRST FRAME
+First Frame establishes the opening composition.
+
+OPTICS
+16:9, PROJECT TIMELINE FPS 24, frame-accurate planning.
+
+CAMERA LIFE
+One motivated camera move per shot and readable contact.
+
+SHOTS
+The detailed micro-shot list below is the editorial shot plan.
+
+PHYSICS
+Every action has contact, force transfer, material response, recoil and recovery.
+
+LIGHTING
+Motivated practical and effect lighting.
+
+AUDIO
+No dialogue, synchronized effects, silence and HOLD ranges where required.
+
+STYLE
+ULTRA-FAST MICRO-CUT SAKUGA. 2D hand-drawn cel animation, on ones, on twos and on threes as planned.
+
+QUALITY
+No text or logos; exactly two characters; persistent continuity.
+
+POSITIVE CONSTRAINTS
+Preserve story, identity, geography and ending.
+
+ADAPTIVE FPS & ANIMATION EXPOSURE SYSTEM
+PROJECT TIMELINE FPS: 24
+NATIVE GENERATION FPS: UNVERIFIED OR UNCERTAIN
+DELIVERY FPS: UNVERIFIED OR UNCERTAIN
+TOTAL FRAMES: 240
+Exposure is planned in milliseconds; On Ones, On Twos, On Threes, impact frames and smear frames are separate concepts.
+
+DETAILED DIRECTOR TIMELINE
+The frame plan, physics, camera, continuity and sampled micro-timing are the directing record.
+
+MASTER ACTION BEAT GRID
+B01 setup; B02 contact; B03 consequence; B04 ending.
+
+MICRO-SHOT LIST
+MS001 F0000–F0012 | 12 frames | MODE=ULTRA | CAM=locked readable camera | ACTION=anticipation contact result recovery | SECONDARY=eyes fingers cloth | PHYSICS/RESULT=force transfer and material response | VFX/SOUND=source path and impact cue | CONTINUITY/CUT=inherited state to motivated transition
+MS002 F0012–F0024 | 12 frames | MODE=ULTRA | CAM=locked readable camera | ACTION=anticipation contact result recovery | SECONDARY=eyes fingers cloth | PHYSICS/RESULT=force transfer and material response | VFX/SOUND=source path and impact cue | CONTINUITY/CUT=inherited state to motivated transition
+MS003 F0024–F0036 | 12 frames | MODE=ULTRA | CAM=locked readable camera | ACTION=anticipation contact result recovery | SECONDARY=eyes fingers cloth | PHYSICS/RESULT=force transfer and material response | VFX/SOUND=source path and impact cue | CONTINUITY/CUT=inherited state to motivated transition
+MS004 F0036–F0048 | 12 frames | MODE=ULTRA | CAM=locked readable camera | ACTION=anticipation contact result recovery | SECONDARY=eyes fingers cloth | PHYSICS/RESULT=force transfer and material response | VFX/SOUND=source path and impact cue | CONTINUITY/CUT=inherited state to motivated transition
+MS005 F0048–F0060 | 12 frames | MODE=ULTRA | CAM=locked readable camera | ACTION=anticipation contact result recovery | SECONDARY=eyes fingers cloth | PHYSICS/RESULT=force transfer and material response | VFX/SOUND=source path and impact cue | CONTINUITY/CUT=inherited state to motivated transition
+MS006 F0060–F0072 | 12 frames | MODE=ULTRA | CAM=locked readable camera | ACTION=anticipation contact result recovery | SECONDARY=eyes fingers cloth | PHYSICS/RESULT=force transfer and material response | VFX/SOUND=source path and impact cue | CONTINUITY/CUT=inherited state to motivated transition
+MS007 F0072–F0084 | 12 frames | MODE=ULTRA | CAM=locked readable camera | ACTION=anticipation contact result recovery | SECONDARY=eyes fingers cloth | PHYSICS/RESULT=force transfer and material response | VFX/SOUND=source path and impact cue | CONTINUITY/CUT=inherited state to motivated transition
+MS008 F0084–F0096 | 12 frames | MODE=ULTRA | CAM=locked readable camera | ACTION=anticipation contact result recovery | SECONDARY=eyes fingers cloth | PHYSICS/RESULT=force transfer and material response | VFX/SOUND=source path and impact cue | CONTINUITY/CUT=inherited state to motivated transition
+MS009 F0096–F0108 | 12 frames | MODE=ULTRA | CAM=locked readable camera | ACTION=anticipation contact result recovery | SECONDARY=eyes fingers cloth | PHYSICS/RESULT=force transfer and material response | VFX/SOUND=source path and impact cue | CONTINUITY/CUT=inherited state to motivated transition
+MS010 F0108–F0120 | 12 frames | MODE=ULTRA | CAM=locked readable camera | ACTION=anticipation contact result recovery | SECONDARY=eyes fingers cloth | PHYSICS/RESULT=force transfer and material response | VFX/SOUND=source path and impact cue | CONTINUITY/CUT=inherited state to motivated transition
+MS011 F0120–F0132 | 12 frames | MODE=ULTRA | CAM=locked readable camera | ACTION=anticipation contact result recovery | SECONDARY=eyes fingers cloth | PHYSICS/RESULT=force transfer and material response | VFX/SOUND=source path and impact cue | CONTINUITY/CUT=inherited state to motivated transition
+MS012 F0132–F0144 | 12 frames | MODE=ULTRA | CAM=locked readable camera | ACTION=anticipation contact result recovery | SECONDARY=eyes fingers cloth | PHYSICS/RESULT=force transfer and material response | VFX/SOUND=source path and impact cue | CONTINUITY/CUT=inherited state to motivated transition
+MS013 F0144–F0156 | 12 frames | MODE=ULTRA | CAM=locked readable camera | ACTION=anticipation contact result recovery | SECONDARY=eyes fingers cloth | PHYSICS/RESULT=force transfer and material response | VFX/SOUND=source path and impact cue | CONTINUITY/CUT=inherited state to motivated transition
+MS014 F0156–F0168 | 12 frames | MODE=ULTRA | CAM=locked readable camera | ACTION=anticipation contact result recovery | SECONDARY=eyes fingers cloth | PHYSICS/RESULT=force transfer and material response | VFX/SOUND=source path and impact cue | CONTINUITY/CUT=inherited state to motivated transition
+MS015 F0168–F0180 | 12 frames | MODE=ULTRA | CAM=locked readable camera | ACTION=anticipation contact result recovery | SECONDARY=eyes fingers cloth | PHYSICS/RESULT=force transfer and material response | VFX/SOUND=source path and impact cue | CONTINUITY/CUT=inherited state to motivated transition
+MS016 F0180–F0192 | 12 frames | MODE=ULTRA | CAM=locked readable camera | ACTION=anticipation contact result recovery | SECONDARY=eyes fingers cloth | PHYSICS/RESULT=force transfer and material response | VFX/SOUND=source path and impact cue | CONTINUITY/CUT=inherited state to motivated transition
+MS017 F0192–F0204 | 12 frames | MODE=ULTRA | CAM=locked readable camera | ACTION=anticipation contact result recovery | SECONDARY=eyes fingers cloth | PHYSICS/RESULT=force transfer and material response | VFX/SOUND=source path and impact cue | CONTINUITY/CUT=inherited state to motivated transition
+MS018 F0204–F0216 | 12 frames | MODE=ULTRA | CAM=locked readable camera | ACTION=anticipation contact result recovery | SECONDARY=eyes fingers cloth | PHYSICS/RESULT=force transfer and material response | VFX/SOUND=source path and impact cue | CONTINUITY/CUT=inherited state to motivated transition
+MS019 F0216–F0228 | 12 frames | MODE=ULTRA | CAM=locked readable camera | ACTION=anticipation contact result recovery | SECONDARY=eyes fingers cloth | PHYSICS/RESULT=force transfer and material response | VFX/SOUND=source path and impact cue | CONTINUITY/CUT=inherited state to motivated transition
+MS020 F0228–F0240 | 12 frames | MODE=ULTRA | CAM=locked readable camera | ACTION=anticipation contact result recovery | SECONDARY=eyes fingers cloth | PHYSICS/RESULT=force transfer and material response | VFX/SOUND=source path and impact cue | CONTINUITY/CUT=inherited state to motivated transition
+
+SECONDARY ANIMATION MAP
+Eyes, fingers, hair, cloth, feet, effects and material responses are selected per shot.
+
+PHYSICAL STATE CONTINUITY
+Each shot inherits positions, velocity, limb state, props, damage and light.
+
+CAMERA-PHYSICS MAP
+Camera position and movement reveal force direction and contact.
+
+IMPACT AND SMEAR SCHEDULE
+1.50s contact event; 4.50s impact event; 8.97s direction change; clean return poses.
+
+FRAME-ACCURATE TIMELINE
+Target FPS: 24. Total frames: 240.
+MICRO-TIMELINE / SAMPLED EVENTS
+0.03-second sampled event planning
+MICRO-TICK 0.00–1.50 | HOLD | opening state remains stable
+MICRO-TICK 1.50–1.53 | EVENT | contact and force transfer
+MICRO-TICK 1.53–4.50 | HOLD | inherited movement state
+MICRO-TICK 4.50–4.53 | EVENT | impact and material response
+MICRO-TICK 4.53–8.97 | HOLD | continuous causal action
+MICRO-TICK 8.97–9.00 | EVENT | direction change and recovery
+MICRO-TICK 9.00–10.00 | HOLD | final state and audio tail
+
+VIDEO GENERATION PROMPT
+MODEL: Kling 4.5 Preview. KEYFRAMES mode. Use text with an optional First Frame and optional Last Frame. No Omni Reference mode and no intermediate keyframes. Follow the sequence, identity locks, causal physics, camera directions, audio, and ending described above. Native output FPS is unverified.
+
+POST-PRODUCTION INSTRUCTIONS
+Assemble or conform only after reviewing the generated take. Label native generated frames, duplication, interpolation, and frame-rate conforming separately.
+
+VALIDATION REPORT
+Planning validation only. It does not prove generated video quality.

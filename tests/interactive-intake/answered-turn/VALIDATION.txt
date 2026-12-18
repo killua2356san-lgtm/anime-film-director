@@ -1,18 +1,14 @@
-Prompt preflight record — answered turn
-========================================
+Prompt preflight record
+======================
 
-Command:
-python3 scripts/validate_prompt.py tests/interactive-intake/answered-turn/PROMPT.txt --seconds 45
+Command: python3 scripts/validate_prompt.py tests/interactive-intake/answered-turn/PROMPT.txt --main-prompt --seconds 45
 
-Actual output:
 OK format: full blocks
 OK timeline 0s -> 45s, 11 ranges
+ESTIMATE prompt tokens (chars/4): 2667 / 16000
 OK characters: 10667
+
 0 error(s), 0 warning(s)
 
-Independent shot-boundary check:
-shots=10; coverage=0.0–45.0s; gaps=0; overlaps=0; PASS
-
-The validator's 11 parsed ranges include the ten SHOT ranges plus the AUDIO silence range. It checks prompt structure and parsed timing only; it does not prove generated quality.
-
-No Nano Banana 3 image or Kling video was generated. No credits were consumed.
+Contract: Main Video Prompt only; planning-package tables and sampled micro-timeline are validated separately.
+No video or image generation was performed.

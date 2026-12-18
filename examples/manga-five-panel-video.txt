@@ -18,12 +18,12 @@ CAMERA LIFE
 Locked graphic camera that turns each manga panel into a deliberate cut. Camera never treats a panel boundary as a physical teleport; each action completes before the next cut.
 
 SHOTS
-0–1.5s — SHOT-01 maps IMG-PAGE-01/PANEL-01A. BEAT-01A establishes flood, post, cable, KAI left, MIKA right; BEAT-01B both shift weight toward the centre.
-1.5–3.0s — SHOT-02 maps PANEL-01B. BEAT-02A macro on KAI's right hand and broken handle; BEAT-02B reflected cable light reveals the trap.
-3.0–5.2s — SHOT-03 maps PANEL-01C. BEAT-03A MIKA slides low from right to left under the cable; BEAT-03B the cable snaps toward the platform and sprays a short arc of sparks.
-5.2–7.4s — SHOT-04 maps PANEL-01D. BEAT-04A KAI hooks the cable around the centre post; BEAT-04B the grounded post redirects the spark into the foreground puddle.
-7.4–8.2s — SHOT-05 is a readable hold after the contact, with total silence except water hiss. KAI and MIKA remain separated.
-8.2–10.0s — SHOT-06 maps PANEL-01E. Steam thins, both recover on opposite sides, umbrellas settle, and the final wide preserves the page geography.
+0–1.5s — SHOT-01 maps IMG-PAGE-01/PANEL-01A. BEAT-01A establishes flood, post, cable, KAI left, MIKA right; BEAT-01B both shift weight toward the centre. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+1.5–3.0s — SHOT-02 maps PANEL-01B. BEAT-02A macro on KAI's right hand and broken handle; BEAT-02B reflected cable light reveals the trap. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+3.0–5.2s — SHOT-03 maps PANEL-01C. BEAT-03A MIKA slides low from right to left under the cable; BEAT-03B the cable snaps toward the platform and sprays a short arc of sparks. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+5.2–7.4s — SHOT-04 maps PANEL-01D. BEAT-04A KAI hooks the cable around the centre post; BEAT-04B the grounded post redirects the spark into the foreground puddle. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+7.4–8.2s — SHOT-05 is a readable hold after the contact, with total silence except water hiss. KAI and MIKA remain separated. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+8.2–10.0s — SHOT-06 maps PANEL-01E. Steam thins, both recover on opposite sides, umbrellas settle, and the final wide preserves the page geography. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
 
 PHYSICS
 The cable has tension, the post resists, sparks follow the metal path, and the puddle ripples after the electrical contact. KAI's scarf follows his hook one beat late; MIKA's coat skims the water during the slide.

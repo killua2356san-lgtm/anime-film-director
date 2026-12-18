@@ -17,6 +17,11 @@ FRAME_ROW = re.compile(
     r"^\s*MS\d+\s+F(\d+)\s*[–—-]\s*F(\d+)\s*\|\s*(\d+)\s*frames\s*\|\s*MODE=(STANDARD|ULTRA|EVENT)\b",
     re.M,
 )
+MICRO_ROW = re.compile(
+    r"^\s*(?:MICRO-TICK|TICK)\s+(\d+(?:\.\d+)?)\s*(?:s)?\s*[–—-]\s*"
+    r"(\d+(?:\.\d+)?)\s*(?:s)?\s*\|\s*(HOLD|EVENT)\b",
+    re.M | re.I,
+)
 
 FULL = ["SCENE CONTEXT", "CHARACTERS", "LOCATION MAP", "FIRST FRAME", "OPTICS",
         "CAMERA LIFE", "SHOTS", "PHYSICS", "LIGHTING", "AUDIO", "STYLE",
@@ -38,8 +43,12 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("prompt")
     parser.add_argument("--seconds", type=float, required=True)
+    parser.add_argument("--package", action="store_true",
+                        help="validate a full planning package plus its model prompt")
+    parser.add_argument("--main-prompt", action="store_true",
+                        help="validate only the Main Video Prompt sent to the model")
     parser.add_argument("--micro-timing", action="store_true",
-                        help="require the 0.03-second micro-timeline contract")
+                        help="validate sampled event ticks and HOLD ranges in package mode")
     parser.add_argument("--fps", type=float, default=24.0,
                         help="target display frame rate for frame-accurate checks")
     parser.add_argument("--require-kling45", action="store_true",
@@ -53,9 +62,14 @@ def main():
     parser.add_argument("--strict-reference", action="store_true",
                         help="require the reference reconstruction and fidelity audit contract")
     args = parser.parse_args()
+    if args.package and args.main_prompt:
+        parser.error("--package and --main-prompt are mutually exclusive")
     text = open(args.prompt, encoding="utf-8").read()
     low = text.lower()
     errors, warnings = [], []
+    package_mode = args.package or (not args.main_prompt and (args.frame_accurate or args.micro_cut))
+    if args.main_prompt and (args.frame_accurate or args.micro_cut or args.adaptive_fps):
+        errors.append("--main-prompt cannot request package-only frame, micro-cut, or adaptive FPS checks")
 
     if args.fps not in SUPPORTED_FPS:
         errors.append(f"unsupported project FPS {args.fps:g}; choose one of {SUPPORTED_FPS}")
@@ -81,7 +95,7 @@ def main():
         if "first frame" not in low:
             errors.append("Kling 4.5 mode requires First Frame routing")
 
-    if args.adaptive_fps:
+    if args.adaptive_fps and package_mode:
         for required in ("project timeline fps", "native generation fps", "delivery fps",
                          "on ones", "on twos", "on threes"):
             if required not in low:
@@ -129,13 +143,36 @@ def main():
     if not re.search(r"on twos|on ones|on threes|drawings per second", low):
         warnings.append("no animation cadence instruction")
 
-    if args.micro_timing:
+    if args.micro_timing and package_mode:
         if "micro-timeline" not in low or "0.03" not in low:
-            errors.append("micro-timing requested but the 0.03-second micro-timeline is missing")
+            errors.append("package micro-timing requires a sampled 0.03-second micro-timeline")
         if "hold" not in low:
             warnings.append("micro-timing has no HOLD instruction for unchanged states")
-        if re.search(r"1\s*[–—-]\s*3\s*(?:second|seconds|ثانية|ثوان)", low):
-            warnings.append("broad 1–3 second shot language remains in a micro-timing prompt")
+        micro_rows = []
+        for start, end, kind in MICRO_ROW.findall(text):
+            micro_rows.append((float(start), float(end), kind.upper()))
+        if not micro_rows:
+            errors.append("package micro-timing requires MICRO-TICK sampled rows")
+        else:
+            cursor = 0.0
+            tolerance = 0.006
+            for index, (start, end, kind) in enumerate(micro_rows, 1):
+                if end <= start:
+                    errors.append(f"micro-tick row {index} has non-positive time range")
+                if abs(start - cursor) > tolerance:
+                    errors.append(f"micro-tick gap or overlap before row {index}: {cursor:g}s -> {start:g}s")
+                for value, label in ((start, "start"), (end, "end")):
+                    nearest = round(value / 0.03) * 0.03
+                    is_final = abs(value - args.seconds) <= tolerance
+                    if abs(value - nearest) > tolerance and not is_final:
+                        errors.append(f"micro-tick row {index} {label} {value:g}s is off the 0.03s grid")
+                cursor = end
+            if abs(cursor - args.seconds) > tolerance:
+                errors.append(f"micro-timeline ends at {cursor:g}s, expected {args.seconds:g}s")
+            if not any(kind == "HOLD" for _, _, kind in micro_rows):
+                warnings.append("sampled micro-timeline has no explicit HOLD range")
+    elif args.micro_timing and not package_mode:
+        warnings.append("micro-timing is planning-package metadata; skipped for Main Video Prompt mode")
 
     if args.frame_accurate or args.micro_cut:
         if "frame-accurate timeline" not in low:
@@ -193,6 +230,19 @@ def main():
                     errors.append("micro-cut mode requires secondary animation direction")
                 if "transition" not in low:
                     errors.append("micro-cut mode requires shot transition direction")
+
+    if package_mode:
+        for required in ("detailed director timeline", "video generation prompt",
+                         "post-production instructions", "validation report"):
+            if required not in low:
+                errors.append(f"package mode requires {required.upper()}")
+    elif not args.main_prompt:
+        print("INFO mode: auto-selected Main Video Prompt; use --package for planning-package checks")
+
+    estimated_tokens = len(text) / 4
+    print(f"ESTIMATE prompt tokens (chars/4): {estimated_tokens:.0f} / 16000")
+    if estimated_tokens > 16000:
+        warnings.append("ESTIMATE exceeds the documented 16,000-token prompt limit; shorten the model prompt")
 
     if args.strict_reference:
         if "reference fidelity audit" not in low:

@@ -1,10 +1,10 @@
-# Interactive intake: four selection menus
+# Interactive intake and delivery modes: four selection menus
 
-For scene requests, collect four fields through real interactive menus. Skill editing, installation, or questions about the skill do not start scene intake. Micro-timing, reference protection, and canon research remain automatic after intake.
+For scene requests, collect four fields through structured menus when the host provides them. Skill editing, installation, or questions about the skill do not start scene intake. Micro-timing, reference protection, and canon research remain automatic after intake. `Express Mode` and `Staged Delivery` are output choices that can be requested in the scene brief; they are never a fifth routine intake field.
 
 ## Tool contract
 
-- In OpenCode, call the available `question` tool with a `questions` array. Each item has `header`, `question`, `multiple: false`, and `options` with short `label` and explanatory `description` values. Keep headers within 30 characters and labels within 1–5 words.
+- When the host exposes a structured question tool, call it with that host's actual schema. In OpenCode, the available `question` tool uses a `questions` array; each item has `header`, `question`, `multiple: false`, and `options` with short `label` and explanatory `description` values. Keep headers within 30 characters and labels within 1–5 words.
 - Ask missing fields together in one call, in the order below. Do not ask a fifth routine question for a custom answer, character description, or micro-timing preference.
 - OpenCode automatically adds **Type your own answer**. Do not duplicate that option or add a preset called “Type your idea” that merely postpones collecting the actual idea. The built-in custom field is where the user types their idea or another answer immediately.
 - Translate labels, questions, and descriptions into the user's language. Stable route names may stay in English. The host may keep its built-in custom label in its own language.
@@ -83,3 +83,31 @@ INTAKE LOCKS
 ```
 
 Carry these locks into design, image prompts, video prompt, and review. Deliver the independent Nano Banana 3 Visual Style Prompt unless explicitly opted out, keeping it separate from route-specific stills. Micro-timing and canon research run automatically. No media is generated merely because a prompt or menu option requires it.
+
+## Delivery mode contract
+
+The user can request a mode in the scene brief or after intake:
+
+### Express Mode
+
+Deliver one compact inline response containing:
+
+1. `INTAKE LOCKS`, assumptions, selected model, and route;
+2. the scene engine and continuity locks that affect the prompt;
+3. the independent Nano Banana 3 Visual Style Prompt;
+4. route-specific image or reference instructions;
+5. a compact editorial shot list and beat grid covering the requested duration;
+6. the Main Video Prompt;
+7. structural/semantic preflight and unresolved model or account uncertainty.
+
+Keep exact user constraints and route compatibility checks. Do not silently omit a required start/end pair, manga panel mapping, reference manifest, or model limitation. Do not create media.
+
+### Staged Delivery
+
+Use three labelled stages:
+
+- `STAGE 1 — LOCKS AND SCENE ENGINE`: intake normalization, assumptions, research status, geography, characters, style, continuity, rhythm, and FPS contract;
+- `STAGE 2 — VISUAL AND VIDEO PROMPTS`: independent Visual Style Prompt, route-specific still/reference prompts, shot list, beat grid, sampled timing, and Main Video Prompt;
+- `STAGE 3 — QA AND EXPORT OPTIONS`: validator results, semantic preflight, fidelity audit, uncertainty, one-change repairs, and optional file/export instructions.
+
+Show stages inline in order. Continue automatically unless the user asks to pause between stages. A stage boundary does not authorize generation, and a prompt does not prove a generated take.

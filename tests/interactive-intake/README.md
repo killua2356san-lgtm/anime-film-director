@@ -6,7 +6,7 @@ This test verifies the skill's control flow without generating images or video.
 
 With no retained project answers and a question tool available, the skill must call it with four single-selection questions in order: idea, duration, route, direction/freedom. Each offers the documented presets and permits custom text (built in on OpenCode, not duplicated in options). Wait for answers; do not produce a scene, shot list, image prompt, or video prompt yet. Hosts without that tool use four equivalent text menus.
 
-Manual behavior checks:
+Manual checklist (manual behavior checks; not an automated test):
 
 - No scene context: four menus, translated to the user's language.
 - Known idea and duration: ask only route and direction.
@@ -21,7 +21,7 @@ Manual behavior checks:
 
 ## Answered turn contract
 
-After the user supplies all four answers, the skill may produce the route package. It must include `INTAKE LOCKS`, select the requested route, keep image prompts independent from the video prompt, map Manga image IDs to Shot and Beat IDs when applicable, and record unresolved model/tool support as uncertainty.
+After the user supplies all four answers, the skill may produce the route package. It must include `INTAKE LOCKS`, select the requested route, keep image prompts independent from the video prompt, map Manga image IDs to Shot and Beat IDs when applicable, and record unresolved model/tool support as uncertainty. The answered-turn directory is a recorded sample, not proof of a live interactive run.
 
 ## Test fixtures
 

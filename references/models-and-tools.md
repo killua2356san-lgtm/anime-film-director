@@ -1,6 +1,6 @@
 # Kling and Higgsfield tool routing
 
-The facts below were rechecked against official pages on 2026-12-18. Treat account availability, output quality, pricing, and undocumented API details as `UNVERIFIED OR UNCERTAIN` until checked in the active account.
+The facts below were rechecked against the listed official pages on **2026-12-18**. Planned recheck: **2027-03-18** (90 days). `VERIFIED OFFICIAL DOCUMENTATION` means the capability or limit was stated on the page that was read. Treat account availability, output quality, pricing, native FPS, and undocumented API details as `UNVERIFIED OR UNCERTAIN` until checked in the active account.
 
 ## Kling
 
@@ -18,11 +18,15 @@ Use the current official guide when the user names VIDEO 3.0 or Omni. Preserve t
 
 ### Kling 4.5 Preview
 
+Source pages checked on 2026-12-18: `https://kling.ai/feature/ai-video-generator` and `https://kling.ai/feature/kling-4-5-preview`.
+
 `VERIFIED OFFICIAL DOCUMENTATION`: the current official page describes 3–45 second clips, text or Keyframes input, first frame or first + last frame, multi-shot prompting, native sound/music/dialogue, 480p Draft, and 1080p when available in the account. Its FAQ states a prompt limit up to 16,000 tokens and says Kling 4.5 Preview runs in Keyframes mode, with no Omni Reference or intermediate keyframes for this model. The page advertises MCP, CLI, and plugin access; that does not establish this workspace's account access or an API schema.
 
 Use it for a 3–45 second text-to-video or keyframe-led multi-shot scene with explicit timed shots. Do not assume Omni references, intermediate keyframes, native output FPS, or a public API schema in this path.
 
 ### Kling 4.0
+
+Source page checked on 2026-12-18: `https://kling.ai/quickstart/kling-4-model-user-guide`.
 
 `VERIFIED OFFICIAL DOCUMENTATION`: the reviewed guide describes 3–30 seconds, up to 8,000 tokens, 720p/1080p/4K options, multi-shot, audio, keyframes, and an Omni Reference path. Keyframes and Omni are described as separate modes; reference roles must be named in the prompt. Some extension/HDR claims were marked coming soon in the source guide.
 

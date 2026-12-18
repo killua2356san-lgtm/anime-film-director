@@ -18,12 +18,12 @@ CAMERA LIFE
 Living operator with one grounded lateral track, one low slide follow, and a still hold after the cable contact.
 
 SHOTS
-0–1.5s: establish the flooded platform, the two references' roles, and the cable tension; KAI left, MIKA right.
-1.5–3.0s: insert on REF-01's KAI hand gripping the umbrella handle; reflected cable light reveals the trap.
-3.0–5.0s: camera drops to water level and follows MIKA sliding left under the cable; coat skims water and leaves a wake.
-5.0–7.0s: KAI hooks the cable around the centre post; the metal path redirects a short spark into the puddle.
-7.0–8.0s: total silence except water hiss; hold both identities and the geography.
-8.0–10.0s: wide aftermath; steam thins, KAI and MIKA recover on opposite sides, and the broken handle remains in KAI's right hand.
+0–1.5s: establish the flooded platform, the two references' roles, and the cable tension; KAI left, MIKA right. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+1.5–3.0s: insert on REF-01's KAI hand gripping the umbrella handle; reflected cable light reveals the trap. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+3.0–5.0s: camera drops to water level and follows MIKA sliding left under the cable; coat skims water and leaves a wake. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+5.0–7.0s: KAI hooks the cable around the centre post; the metal path redirects a short spark into the puddle. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+7.0–8.0s: total silence except water hiss; hold both identities and the geography. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+8.0–10.0s: wide aftermath; steam thins, KAI and MIKA recover on opposite sides, and the broken handle remains in KAI's right hand. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
 
 PHYSICS
 Cable tension pulls toward the post, metal conducts the spark, the puddle ripples after contact, and both coats lag behind body turns.

@@ -45,9 +45,22 @@ Ultra-Fast shot limits are time-based at 0.125–0.50 seconds and are converted 
 
 ## Validation
 
+The repository uses two explicit validation contracts:
+
+- `--main-prompt` checks only the `Main Video Prompt` sent to a model. Planning tables and sampled micro-timing remain outside that prompt.
+- `--package` checks a complete planning package containing the director timeline, frame timeline, sampled micro-timeline, continuity maps, generation prompt, post-production instructions, and validation report.
+
+Validate a complete 10-second package with every planning check:
+
 ```bash
-python3 scripts/validate_prompt.py path/to/prompt.txt --seconds 45 --fps 24 --frame-accurate --micro-cut --micro-timing --require-kling45 --adaptive-fps
-python3 scripts/check_semantic.py path/to/prompt.txt
+python3 scripts/validate_prompt.py tests/fixtures/validator/valid-10s-package.txt --package --seconds 10 --fps 24 --frame-accurate --micro-cut --micro-timing --require-kling45 --adaptive-fps
+```
+
+Validate a model prompt with the lighter contract:
+
+```bash
+python3 scripts/validate_prompt.py examples/text-to-prompt-video.txt --main-prompt --seconds 10
+python3 scripts/check_semantic.py examples/text-to-prompt-video.txt --seconds 10
 python3 -m unittest discover -s tests -v
 ```
 
@@ -57,6 +70,7 @@ Validation checks structure and timing. It cannot prove generated identity, moti
 
 - `SKILL.md` — skill rules and workflow.
 - `references/` — directing, animation, camera, model, FPS, reference, evidence, and export guidance.
+- `docs/research/` — unedited historical research snapshots and provenance records; current workflow rules live in `SKILL.md`.
 - `scripts/` — validators and adaptive timing calculations.
 - `templates/` — reusable production forms.
 - `examples/` — route examples.

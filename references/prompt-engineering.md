@@ -6,7 +6,7 @@
 - **Numbered editorial shots:** continuous camera takes with explicit boundaries; choose boundaries from actual cuts or staging changes, not a fixed 1–3 second default.
 - **Ultra-fast micro-shots:** frame-numbered 0.125–0.50-second action shots at the selected project FPS, each with a purpose, physical state, secondary animation, frame events, material result, sound cue, and motivated transition.
 - **Event-dense physics-driven:** frame-numbered action planning with flexible shot length when uninterrupted force transfer or camera choreography improves readability; record the reason for every shot above 0.50 seconds.
-- **Micro-timeline:** the default 0.03-second planning ticks for frame-granular motion, clothing, background, drawing, camera, light, and sound changes. It is separate from editorial cuts.
+- **Sampled micro-timeline:** a planning-package record of 0.03-second event boundaries and explicit `HOLD` ranges for motion, clothing, background, drawing, camera, light, and sound changes. It is separate from editorial cuts and is not required inside the Main Video Prompt.
 - **Frame-accurate timeline:** displayable frame ranges that cover the full duration with no gaps or overlaps. Total frames equal duration multiplied by the selected project FPS.
 - **Compact timeline:** short acting or comedy scenes.
 - **Start-frame route:** image prompt plus a matching first-frame block.
@@ -47,7 +47,7 @@ Kling 4.5 Preview has no Omni Reference mode or intermediate keyframes in the re
 
 `SH03, 2.4–3.8s: medium-wide profile, camera at waist height on the near side of the axis, 35mm-like neutral perspective, a short lateral track ending in a lock. A stays screen-left and attacks rightward; B stays screen-right and blocks with the planted rear foot. A's shoulder leads the arc, contact occurs at 3.1s, one brief ivory/black impact frame follows, then B recoils one step and keeps the broken rail behind the right shoulder.`
 
-Every editorial shot should answer: when, where the camera is, who is where, one main action, exact contact/non-contact, visible result, and next state. A micro-timeline should answer what changes at each 0.03-second tick and carry unchanged details with `HOLD`.
+Every editorial shot should answer: when, where the camera is, who is where, one main action, exact contact/non-contact, visible result, and next state. A sampled micro-timeline should record event boundaries on the 0.03-second grid and carry unchanged intervals with explicit `HOLD` ranges.
 
 Every Ultra-Fast micro-shot must additionally answer: start frame, end frame, frame duration, secondary animation, centre of mass, planted support, force path, material response, frame event, sound cue, inherited physical state, and transition reason.
 
@@ -70,7 +70,7 @@ For Manga-to-Prompt, add `PAGE/PANEL ID`, then map it to a `SHOT ID` and `BEAT I
 
 ## Timing language
 
-Cover 0 to the requested duration without gaps. Put major events at exact times. Always use a micro-timeline for 0.03-second motion states, a beat grid for intent/action/consequence, and a cut list for actual editorial cuts. A short prompt can use semicolon-separated micro-beats inside one shot, but the action order must remain causal.
+Cover 0 to the requested duration without gaps. Put major events at exact times. In the planning package, use a sampled micro-timeline for 0.03-second event boundaries and HOLD intervals, a beat grid for intent/action/consequence, and a cut list for actual editorial cuts. A short prompt can use semicolon-separated micro-beats inside one shot, but the action order must remain causal.
 
 When Ultra-Fast mode is active, also include `ADAPTIVE FPS & ANIMATION EXPOSURE SYSTEM`, `MASTER ACTION BEAT GRID`, `MICRO-SHOT LIST`, `SECONDARY ANIMATION MAP`, `PHYSICAL STATE CONTINUITY`, `CAMERA-PHYSICS MAP`, `IMPACT AND SMEAR SCHEDULE`, and `FRAME-ACCURATE TIMELINE`. Separate `DETAILED DIRECTOR TIMELINE`, `VIDEO GENERATION PROMPT`, `POST-PRODUCTION INSTRUCTIONS`, and `VALIDATION REPORT`. Preserve the complete plan when the model route requires production segmentation.
 

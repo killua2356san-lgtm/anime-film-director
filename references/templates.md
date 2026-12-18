@@ -17,6 +17,14 @@ INTAKE — choose a preset or write a custom answer for each missing field
 Reply with the missing choices or your own text. Selecting a route prepares prompts; it does not generate media.
 ```
 
+## Delivery mode selector
+
+```text
+DELIVERY MODE: FULL PACKAGE / EXPRESS MODE / STAGED DELIVERY
+```
+
+`EXPRESS MODE` is a compact single response. `STAGED DELIVERY` uses the three headings `STAGE 1 — LOCKS AND SCENE ENGINE`, `STAGE 2 — VISUAL AND VIDEO PROMPTS`, and `STAGE 3 — QA AND EXPORT OPTIONS`. Neither mode adds a fifth intake question or authorizes generation.
+
 ## Intake locks
 
 ```text

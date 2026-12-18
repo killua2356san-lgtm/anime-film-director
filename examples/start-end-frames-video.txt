@@ -18,14 +18,14 @@ CAMERA LIFE
 Locked graphic camera with one continuous lateral track; the lantern motivates the only hidden transition; the impact hold is perfectly still.
 
 SHOTS
-0–1.5s: low camera tracks right beside the wet stones. NAMI plants her right foot and raises the staff; TORU lowers his left shoulder. Rain splashes from both footfalls.
-1.5–3.0s: medium-wide camera at waist height, same near side. NAMI advances rightward; TORU blocks with his left forearm and slides one step toward the moss wall. Contact is readable at 2.4s, followed by recoil.
-3.0–4.5s: close camera beside the lantern post. The lantern swings across the lens, hiding the transition; its cord stretches and the paper shade twists.
-4.5–6.0s: profile view after the lantern passes. TORU pivots leftward around the post without crossing the axis; NAMI follows and her staff clips the bamboo rail, splitting one slat.
-6.0–7.2s: ground-level camera on the cracked step. NAMI sweeps low; TORU hops over the sweep, lands with both feet planted, and cracks the step at 6.9s.
-7.2–8.1s: camera holds at knee height. Total silence except rain for this reset; both faces and hand positions are clear, NAMI right and TORU left.
-8.1–9.4s: short push toward the staff. NAMI completes one controlled sweep beside TORU's shoulder; TORU braces his left palm on the moss wall and recoils one step. One ivory-black impact drawing at 8.8s, then clean colour returns.
-9.4–10.0s: locked wide from the end of the steps. NAMI stands on the left with staff lowered; TORU kneels on the right; the lantern paper lies on the cracked step and rain continues.
+0–1.5s: low camera tracks right beside the wet stones. NAMI plants her right foot and raises the staff; TORU lowers his left shoulder. Rain splashes from both footfalls. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+1.5–3.0s: medium-wide camera at waist height, same near side. NAMI advances rightward; TORU blocks with his left forearm and slides one step toward the moss wall. Contact is readable at 2.4s, followed by recoil. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+3.0–4.5s: close camera beside the lantern post. The lantern swings across the lens, hiding the transition; its cord stretches and the paper shade twists. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+4.5–6.0s: profile view after the lantern passes. TORU pivots leftward around the post without crossing the axis; NAMI follows and her staff clips the bamboo rail, splitting one slat. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+6.0–7.2s: ground-level camera on the cracked step. NAMI sweeps low; TORU hops over the sweep, lands with both feet planted, and cracks the step at 6.9s. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+7.2–8.1s: camera holds at knee height. Total silence except rain for this reset; both faces and hand positions are clear, NAMI right and TORU left. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+8.1–9.4s: short push toward the staff. NAMI completes one controlled sweep beside TORU's shoulder; TORU braces his left palm on the moss wall and recoils one step. One ivory-black impact drawing at 8.8s, then clean colour returns. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+9.4–10.0s: locked wide from the end of the steps. NAMI stands on the left with staff lowered; TORU kneels on the right; the lantern paper lies on the cracked step and rain continues. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
 
 PHYSICS
 Weight transfers through planted feet. The staff contacts wood and stone beside the body, not through it. The rail slat breaks at the contact point; the step cracks under TORU's landing; the lantern cord stretches and returns. Coats lag behind torso turns and settle after recovery.

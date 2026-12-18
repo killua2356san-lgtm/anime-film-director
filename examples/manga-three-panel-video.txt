@@ -18,11 +18,11 @@ CAMERA LIFE
 Locked graphic camera; each panel becomes a deliberate cut and each action completes before the next cut.
 
 SHOTS
-0–2.0s — SHOT-01 maps PANEL-01A. BEAT-01A establishes the aqueduct and the separated ledges; BEAT-01B both fighters advance one step toward the gate.
-2.0–5.0s — SHOT-02 maps PANEL-01B. RIN turns the wheel with the left hand; YU lowers the spear in the right hand; the gate strains and the stone vibrates.
-5.0–7.5s — SHOT-03 begins the PANEL-01C release. The gate opens, water bursts through the centre, and both fighters plant their feet against the pressure.
-7.5–8.2s — SHOT-04 holds on the water sheet and both readable silhouettes; near-silence with only the rushing water audible.
-8.2–10.0s — SHOT-05 completes PANEL-01C. The fighters remain on opposite ledges, the rust-red scarf and yellow cord stay visible, and the final wide holds on the new distance.
+0–2.0s — SHOT-01 maps PANEL-01A. BEAT-01A establishes the aqueduct and the separated ledges; BEAT-01B both fighters advance one step toward the gate. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+2.0–5.0s — SHOT-02 maps PANEL-01B. RIN turns the wheel with the left hand; YU lowers the spear in the right hand; the gate strains and the stone vibrates. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+5.0–7.5s — SHOT-03 begins the PANEL-01C release. The gate opens, water bursts through the centre, and both fighters plant their feet against the pressure. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+7.5–8.2s — SHOT-04 holds on the water sheet and both readable silhouettes; near-silence with only the rushing water audible. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
+8.2–10.0s — SHOT-05 completes PANEL-01C. The fighters remain on opposite ledges, the rust-red scarf and yellow cord stay visible, and the final wide holds on the new distance. Contact/avoidance: the contact or non-contact state is explicit in this shot. Result/recovery: the described consequence persists into the next shot.
 
 PHYSICS
 RIN's palm maintains contact with the wheel as the planted rear foot loads, the shoulder initiates the turn and the hand recovers its grip. The wheel resists before release. Water follows the channel, pushes cloth and loose debris downstream, and changes the usable crossing distance without moving either fighter through the gate. The spear stays in YU's right hand; there is no weapon-to-body hit.

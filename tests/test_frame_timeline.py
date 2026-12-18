@@ -28,6 +28,10 @@ PHYSICAL STATE CONTINUITY
 CAMERA-PHYSICS MAP
 IMPACT AND SMEAR SCHEDULE
 FRAME-ACCURATE TIMELINE
+DETAILED DIRECTOR TIMELINE
+VIDEO GENERATION PROMPT
+POST-PRODUCTION INSTRUCTIONS
+VALIDATION REPORT
 MS001 F0000–F0012 | 12 frames | MODE=ULTRA | camera / action / result / transition
 MS002 F0012–F0024 | 12 frames | MODE=ULTRA | camera / action / result / transition
 """
@@ -54,6 +58,17 @@ class FrameTimelineRegression(unittest.TestCase):
         result = self.run_check(text)
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("gap or overlap", result.stdout)
+
+    def test_overlap_fails(self):
+        text = BASE.replace("F0012–F0024", "F0011–F0024")
+        result = self.run_check(text)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("gap or overlap", result.stdout)
+
+    def test_missing_fps_metadata_fails_adaptive_package_check(self):
+        result = self.run_check(BASE, "--adaptive-fps")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("PROJECT TIMELINE FPS", result.stdout)
 
     def test_ultra_shot_over_half_second_fails(self):
         text = BASE.replace("F0000–F0012 | 12 frames", "F0000–F0013 | 13 frames")
