@@ -9,7 +9,7 @@ This is a pre-generation review of the scene package and prompt. It is not a gen
 Command:
 
 ```bash
-python3 scripts/validate_prompt.py tests/wind-platform-fight/PROMPT.txt --seconds 10
+python3 scripts/validate_prompt.py tests/fixtures/wind-platform-fight/PROMPT.txt --seconds 10
 ```
 
 Result: `OK format: full blocks`, timeline `0s -> 10s`, `0 error(s), 0 warning(s)`. The package structure check found all 18 expected skill/test files. The validator confirms structure and timing only; it does not prove model output.

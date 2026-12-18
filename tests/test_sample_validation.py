@@ -16,9 +16,9 @@ MAIN_PROMPTS = (
     (ROOT / "examples" / "manga-five-panel-video.txt", 10),
     (ROOT / "examples" / "start-end-frames-video.txt", 10),
     (ROOT / "examples" / "reference-photos-video.txt", 10),
-    (ROOT / "tests" / "wind-platform-fight" / "PROMPT.txt", 10),
-    (ROOT / "tests" / "greenhouse-glass-fight" / "PROMPT.txt", 10),
-    (ROOT / "tests" / "interactive-intake" / "answered-turn" / "PROMPT.txt", 45),
+    (ROOT / "tests" / "fixtures" / "wind-platform-fight" / "PROMPT.txt", 10),
+    (ROOT / "tests" / "fixtures" / "greenhouse-glass-fight" / "PROMPT.txt", 10),
+    (ROOT / "tests" / "fixtures" / "interactive-intake" / "answered-turn" / "PROMPT.txt", 45),
 )
 
 

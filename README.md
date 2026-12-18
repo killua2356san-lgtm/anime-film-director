@@ -1,8 +1,12 @@
-# Anime Film Director
+# Anime Film Director for OpenCode, Claude Code, and Claude.ai
 
 OpenCode skill for directing anime action scenes and producing model-aware video prompts. It includes autonomous canon research, strict reference handling, physics-first choreography, Ultra-Fast Micro-Cut Sakuga, adaptive FPS timing, camera direction, VFX, sound design, validation, and Kling 4.5 Preview routing.
 
-## Install for OpenCode
+## Install for OpenCode, Claude Code, and Claude.ai
+
+The skill is a portable directory package for OpenCode, Claude Code, and Claude.ai. Follow the platform-specific instructions in [`references/platform-installation.md`](references/platform-installation.md). The Claude upload ZIP is documented in [`CLAUDE-SKILL-INSTALL.md`](CLAUDE-SKILL-INSTALL.md).
+
+### OpenCode
 
 ```bash
 mkdir -p ~/.config/opencode/skills/anime-film-director
@@ -10,6 +14,14 @@ cp -a ./. ~/.config/opencode/skills/anime-film-director/
 ```
 
 Then invoke the skill with `anime-film-director`.
+
+### Claude Code
+
+Copy the project to `~/.claude/skills/anime-film-director/` or `.claude/skills/anime-film-director/`, then invoke `/anime-film-director`.
+
+### Claude.ai
+
+Build the root-folder ZIP described in [`CLAUDE-SKILL-INSTALL.md`](CLAUDE-SKILL-INSTALL.md), then upload it through Claude's custom skill flow. Account and workspace availability are platform-dependent.
 
 ## Default video target
 
@@ -74,7 +86,7 @@ Validation checks structure and timing. It cannot prove generated identity, moti
 - `scripts/` — validators and adaptive timing calculations.
 - `templates/` — reusable production forms.
 - `examples/` — route examples.
-- `tests/` — regression and adaptive FPS tests.
+- `tests/` — regression tests; reusable fight and intake samples live in `tests/fixtures/`.
 
 ## Evidence boundary
 

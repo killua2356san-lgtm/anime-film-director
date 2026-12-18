@@ -1,12 +1,12 @@
 Prompt preflight record
 ======================
 
-Command: python3 scripts/validate_prompt.py tests/interactive-intake/answered-turn/PROMPT.txt --main-prompt --seconds 45
+Command: python3 scripts/validate_prompt.py tests/fixtures/wind-platform-fight/PROMPT.txt --main-prompt --seconds 10
 
 OK format: full blocks
-OK timeline 0s -> 45s, 11 ranges
-ESTIMATE prompt tokens (chars/4): 2667 / 16000
-OK characters: 10667
+OK timeline 0s -> 10s, 12 ranges
+ESTIMATE prompt tokens (chars/4): 2089 / 16000
+OK characters: 8357
 
 0 error(s), 0 warning(s)
 

@@ -30,7 +30,7 @@ This is a director's design and prompt preflight, not a generated-take review. T
 Command executed from the skill directory:
 
 ```bash
-python3 scripts/validate_prompt.py tests/greenhouse-glass-fight/PROMPT.txt --seconds 10
+python3 scripts/validate_prompt.py tests/fixtures/greenhouse-glass-fight/PROMPT.txt --seconds 10
 ```
 
 The actual output is recorded in `VALIDATION.txt`. The script checks labelled structure, parsed time ranges, duration, and a few required prompt cues. It does not assess physics, shot quality, or likely model adherence.

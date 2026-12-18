@@ -4,7 +4,7 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PACKAGE = ROOT / "tests" / "interactive-intake" / "answered-turn"
+PACKAGE = ROOT / "tests" / "fixtures" / "interactive-intake" / "answered-turn"
 
 
 class InteractiveFixtureStructure(unittest.TestCase):
