@@ -1,0 +1,8 @@
+IMAGE ID: IMG-TIDEWHEEL-OPENING
+TOOL: Nano Banana 3
+PURPOSE: Optional visual development still for the opening composition of the separate Text-to-Prompt video route. This is not a video prompt and has not been generated.
+ASPECT: 16:9 landscape.
+
+Create one cinematic 2D hand-drawn cel animation keyframe of an abandoned circular tidal mill at night under a low silver moon. The camera is low at the south-west outer rim, 24mm-like wide perspective. Exactly two original fighters are visible: LYRA, a lean young woman on the west screen-left side with a long silver braid tied blue, sleeveless indigo rain coat, pale grey wrap trousers, dark split-toe shoes, holding a short blackened hooked oar with a copper collar; ORIN, a broad tall man on the east screen-right side with close-cropped black hair, rust-orange sleeveless vest, dark undershirt, charcoal trousers, heavy rubber boots, holding a square-headed iron maul.
+
+Show the wet circular stone ring, central bronze axle, six wooden paddles rotating clockwise, shallow water channel, north sluice gate and release lever, south rope bridge, low outer iron rail, and three stone posts. Freeze LYRA in a low probing guard with the hook near the west paddle; freeze ORIN in a planted guard protecting the axle. Cool silver moonlight reflects in the water, with restrained rust-orange accents on the vest and bronze axle. Wet stone, wood grain, iron, rope, and water must be distinct. Strong asymmetrical staging, both faces and weapons readable, no extra people, no text, no logos, no existing characters or franchise references. The image is a single still; show motion only through frozen water arcs, coat hems, and a slightly blurred paddle tip.

@@ -1,0 +1,47 @@
+SCENE CONTEXT
+10-second 2D hand-drawn cel anime action scene on a wet slate platform under a broken roof. Exactly two fighters: NARA and JIN. The dramatic change is NARA's anchored chain control becoming dangerous when JIN turns the crosswind into leverage. Tone: tense, graphic, physically readable.
+
+CHARACTERS
+NARA: 20, compact athletic build, cropped silver hair, charcoal sleeveless jacket, teal sash, fitted black trousers, red-soled shoes. NARA uses a thin steel chain with a blunt hook in her right hand. Her movement is low, circular, and opportunistic; she releases the chain before losing balance.
+JIN: 24, broad build, dark braided hair, ochre rain coat, dark trousers, heavy boots. JIN uses a closed iron parasol as a staff and shield. His movement is planted and linear; his rear heel carries his weight and his recovery is visible after a missed thrust.
+
+LOCATION MAP
+The abandoned slate platform is 14 metres east-west and 6 metres north-south. NARA starts west at x=2.5, y=3, screen-left facing east. JIN starts east at x=11, y=3, screen-right facing west. A fixed iron drain ring is at x=6.5, y=3. A broken signal post is at x=8.5, y=1.2. A waist-high platform edge runs along the south side. A loose slate sign lies near x=4, y=2. A roof gap above centre sends crosswind from north to south. A rusted ticket frame stands behind JIN at x=12, y=4.5. The chain becomes a stable line only when its hook catches the drain ring.
+
+FIRST FRAME
+Low wide camera from the south-west corner, 28mm-like perspective, slightly below waist height. NARA occupies the left third with the chain skimming wet slate; JIN occupies the right third with the closed iron parasol lowered across his body. The roof gap, drain ring, broken signal post, south edge, and loose sign are visible. White wind marks travel north to south and slate water moves toward the edge.
+
+OPTICS
+Use a grounded camera with readable perspective. Wide shots preserve the map; the ground insert compresses attention onto the hook and ring; the overhead is vertical and keeps west/east placement unchanged. One camera move dominates each shot and ends in a readable stop.
+
+CAMERA LIFE
+The camera is a living operator close to the platform: restrained handheld drift in preparation, one short jolt at metal contact, a clean locked impact frame, a controlled overhead rise, and a final static hold. The lens never outruns the fighters and the faces, hands, chain, and parasol remain readable.
+
+SHOTS
+SH01, 0.0–1.1s: low wide from the south-west corner, 28mm-like perspective, a short forward skim ending in a hold. NARA stays screen-left facing east and lets the chain skim the slate; JIN stays screen-right facing west and lowers the closed parasol. The roof gap sends white wind marks north to south, the loose sign slides toward the south edge, and the drain ring remains between them.
+SH02, 1.1–2.3s: medium profile beside NARA, camera at hip height on the south side, a short lateral track following her shoulder. NARA shifts weight to the rear foot, draws the right shoulder back, then throws the hook east along one low arc. Use one brief chain smear during the fastest travel, then restore a clean hook silhouette as it approaches the drain ring.
+SH03, 2.3–3.5s: ground-level insert at the drain ring, camera 20 centimetres above the wet slate, pull back with the chain. The hook catches the fixed ring at 2.72s. Hold one ivory-and-black impact frame at contact, then restore the muted palette. Slack becomes taut; NARA's shoulder rotates through the line and JIN's boots slide half a step south as the tension reaches him.
+SH04, 3.5–4.9s: medium-wide profile from the south side, 35mm-like perspective, one lateral track ending in a lock. JIN loads the rear heel and thrusts the closed iron parasol west. NARA pivots around the taut chain, the staff passes through her former space, and JIN's heel scrapes a bright line in wet slate. NARA remains left and JIN remains right.
+SH05, 4.9–6.2s: vertical overhead, camera rises directly above the centre and stops. NARA circles the drain ring counter-clockwise while JIN turns to keep the parasol between them. The map remains unchanged: NARA west, JIN east, broken signal post south-east, platform edge south. The loose slate sign slides to the edge under the north-to-south wind.
+SH06, 6.2–7.5s: tight three-quarter view at the parasol shaft, camera at chest height, a half-orbit that ends on both faces and both hands. NARA loops the chain once around the shaft at 6.85s. JIN braces with both boots, the iron canopy housing bends slightly, and both bodies settle into opposing diagonal lines. Hair, coat, sash, and chain follow through a fraction after the torsos.
+SH07, 7.5–7.95s: low locked two-shot from the south side. Total silence. JIN shifts weight to the rear heel and reaches for the parasol release; NARA lowers her centre and watches the hinge. Keep the chain taut and the opposing positions unchanged.
+SH08, 7.95–9.1s: medium-wide rising with the opening parasol, camera starts beside the wet slate and rises to shoulder height. JIN opens the iron parasol into the crosswind at 7.95s; its canopy catches the north-to-south wind and pulls the taut chain south. NARA releases the hook at 8.35s before the edge pull becomes a fall, uses one short white wind burst as the release punctuation, rolls clear of the edge, and recovers west of the ring.
+SH09, 9.1–10.0s: wide static from the south side, a clean final hold. The loose chain lies beside the drain ring. JIN holds the open parasol with one torn rib; NARA stands west of the ring in low guard. The loose sign rests at the edge, slate water drips, the broken signal post and ticket frame remain fixed, and both fighters face each other across the original axis.
+
+PHYSICS
+The chain has slack before the hook catches the fixed drain ring, then visible tension travels from ring to hook to NARA's shoulder and to JIN's sliding boots. NARA's pivot follows the chain line and leaves her balanced. JIN's thrust has planted heel, forward extension, miss, and recovery. The opened iron parasol catches the directional crosswind; canopy fabric and one rib deform, the chain pulls south, NARA releases the hook, and her roll ends clear of the edge. The hook and chain remain on the slate after release.
+
+LIGHTING
+Overcast blue-grey sky light, wet slate reflections, a pale white rim on wind marks, ochre warmth on JIN's rain coat, and muted teal on NARA's sash. The ivory-and-black impact frame is one brief graphic event at 2.72s; restore the base palette immediately. Keep the roof gap and south edge readable.
+
+AUDIO
+Diegetic sound only: roof wind and wet slate ambience from 0.0–7.5s, chain scrape and hook ring at 2.72s, boot slide and parasol thrust at 3.7–4.35s, metal loop tension at 6.85s. Total silence from 7.5–7.95s. At 7.95s the parasol snaps open, wind pressure rises, the chain releases at 8.35s, and NARA's roll lands with a wet slate thud. End with dripping water and strained canopy fabric, without a separate musical sting.
+
+STYLE
+2D hand-drawn cel animation, slightly irregular black ink, two-step blue-grey shadows, wet slate texture, muted teal and ochre palette, sharp white directional wind marks, stable anatomy in key poses, on twos for holds and preparation, short bursts on ones at 2.72s and 8.35s. Use one brief graphic smear for the hook travel and one clean ivory-and-black impact frame at the ring. Keep faces, hands, chain, and parasol readable.
+
+QUALITY
+Clear silhouettes, grounded feet, causal contact, persistent prop damage, stable screen direction, readable shot boundaries, restrained effects, and a final guarded wide. The action remains physically staged even during the overhead and rising camera move.
+
+POSITIVE CONSTRAINTS
+Exactly two named fighters remain in the scene. NARA stays screen-left and JIN stays screen-right until the overhead preserves the same map. NARA's chain stays in her right hand until the release at 8.35s. The hook remains attached to the drain ring until that release and lies beside the ring afterward. The parasol opens at 7.95s and keeps one torn rib through the final frame. Show the roof gap, south edge, drain ring, broken signal post, loose sign, and ticket frame as continuity anchors. Use clean readable contact poses and restore normal rendering after each graphic accent. Use no text and no logos.

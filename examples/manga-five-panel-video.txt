@@ -1,0 +1,45 @@
+SCENE CONTEXT
+10-second hand-drawn 2D manga-to-anime page adaptation. Exactly two characters: KAI and MIKA. The five-panel page is a sequential storyboard for a flooded station platform; the cable redirects the action.
+
+CHARACTERS
+KAI: lean fighter, cropped pale hair, dark sleeveless coat, red scarf, right hand controls the broken umbrella handle.
+MIKA: athletic fighter, braided dark hair, cream coat, blue hairpin, left hand leads her slide.
+
+LOCATION MAP
+Flooded station platform, metal post at centre, overhead cable above the axis, puddle in the foreground, bench at far left. KAI starts screen-left facing right; MIKA starts screen-right facing left.
+
+FIRST FRAME
+Matches PANEL-01A: wide platform geography with KAI left, MIKA right, cable overhead, puddle foreground.
+
+OPTICS
+Wide 63-degree view for PANEL-01A and PANEL-01E, 47-degree macro for PANEL-01B, low 84-degree action view for PANEL-01C and PANEL-01D.
+
+CAMERA LIFE
+Locked graphic camera that turns each manga panel into a deliberate cut. Camera never treats a panel boundary as a physical teleport; each action completes before the next cut.
+
+SHOTS
+0–1.5s — SHOT-01 maps IMG-PAGE-01/PANEL-01A. BEAT-01A establishes flood, post, cable, KAI left, MIKA right; BEAT-01B both shift weight toward the centre.
+1.5–3.0s — SHOT-02 maps PANEL-01B. BEAT-02A macro on KAI's right hand and broken handle; BEAT-02B reflected cable light reveals the trap.
+3.0–5.2s — SHOT-03 maps PANEL-01C. BEAT-03A MIKA slides low from right to left under the cable; BEAT-03B the cable snaps toward the platform and sprays a short arc of sparks.
+5.2–7.4s — SHOT-04 maps PANEL-01D. BEAT-04A KAI hooks the cable around the centre post; BEAT-04B the grounded post redirects the spark into the foreground puddle.
+7.4–8.2s — SHOT-05 is a readable hold after the contact, with total silence except water hiss. KAI and MIKA remain separated.
+8.2–10.0s — SHOT-06 maps PANEL-01E. Steam thins, both recover on opposite sides, umbrellas settle, and the final wide preserves the page geography.
+
+PHYSICS
+The cable has tension, the post resists, sparks follow the metal path, and the puddle ripples after the electrical contact. KAI's scarf follows his hook one beat late; MIKA's coat skims the water during the slide.
+
+LIGHTING
+Overcast platform light, white cable sparks, and soft reflections in the flood.
+
+AUDIO
+Distant station hum, water steps, cable snap, brief electrical crackle, then total silence except water hiss at 7.4–8.2s.
+
+STYLE
+Black-and-white manga page becomes hand-drawn 2D animation: ink contours, grey screentone translated into restrained cel shadows, panel-like compositions with clean cuts, on twos with sparks on ones.
+
+QUALITY
+Keep KAI's red scarf and MIKA's blue hairpin persistent, preserve the left-right map, and make every panel's action readable before cutting.
+
+POSITIVE CONSTRAINTS
+Exactly two characters. No extra crowd, no text, no subtitles, no logos.
+

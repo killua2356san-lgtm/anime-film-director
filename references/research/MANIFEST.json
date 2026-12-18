@@ -1,0 +1,62 @@
+[
+  {
+    "file": "KNOWLEDGE-SYSTEM.md",
+    "source": "project/references/independent-analysis/KNOWLEDGE-SYSTEM.md",
+    "sha256": "296ef1342168ea8d16598e4b28ad0c2197c2bd1ea35b062338ce7412d304ff96",
+    "role": "unaltered research snapshot; current SKILL.md controls operation"
+  },
+  {
+    "file": "KNOWLEDGE-AUDIT.md",
+    "source": "project/references/independent-analysis/KNOWLEDGE-AUDIT.md",
+    "sha256": "3e8efbad9e1654347a51177334edce79606b49cc314a59a3b882f1faf70e72df",
+    "role": "unaltered research snapshot; current SKILL.md controls operation"
+  },
+  {
+    "file": "PRODUCTION-PACKAGE.md",
+    "source": "project/references/independent-analysis/PRODUCTION-PACKAGE.md",
+    "sha256": "519a57d87c0e9b91bf6c2370e069259603206102f15859903360facff518fbd3",
+    "role": "unaltered research snapshot; current SKILL.md controls operation"
+  },
+  {
+    "file": "MISSION-TESTS.md",
+    "source": "project/references/independent-analysis/MISSION-TESTS.md",
+    "sha256": "7dc1910a65042e12f58eeac00ff633623938716919f2f0075d6983bf53d8f0f1",
+    "role": "unaltered research snapshot; current SKILL.md controls operation"
+  },
+  {
+    "file": "TOOLS-MATRIX.md",
+    "source": "project/references/independent-analysis/TOOLS-MATRIX.md",
+    "sha256": "14f755c404090d3b3c1978193ef64beea5e86f75ccac2a1686f9b5875615c54e",
+    "role": "unaltered research snapshot; current SKILL.md controls operation"
+  },
+  {
+    "file": "OFFICIAL-TOOLS.md",
+    "source": "project/references/independent-analysis/OFFICIAL-TOOLS.md",
+    "sha256": "2c512c3c5850b1230b70ca0e993150e1be93056f3f1d2fb457361c6ddba52906",
+    "role": "unaltered research snapshot; current SKILL.md controls operation"
+  },
+  {
+    "file": "REFERENCE-TIMELINE-ANALYSIS.md",
+    "source": "project/references/independent-analysis/REFERENCE-TIMELINE-ANALYSIS.md",
+    "sha256": "b6e98d0d490a78486ac63bf8c41e03b766729f9ce0d32fcf8cd7d7a5257ba994",
+    "role": "unaltered research snapshot; current SKILL.md controls operation"
+  },
+  {
+    "file": "OBSERVATIONS.md",
+    "source": "project/references/independent-analysis/OBSERVATIONS.md",
+    "sha256": "8ccebd6834d57afa1d8ff724681e50d60537a0b788c0c522b054010b548a0f20",
+    "role": "unaltered research snapshot; current SKILL.md controls operation"
+  },
+  {
+    "file": "REVIEW-PROVENANCE.md",
+    "source": "project/references/independent-analysis/REVIEW-PROVENANCE.md",
+    "sha256": "60d7dd651d3c61ea6c905d163aaad46b4d65a4e38fe43c29b9e6bbf6de7e15fd",
+    "role": "unaltered research snapshot; current SKILL.md controls operation"
+  },
+  {
+    "file": "SKILL-COMPARISON.md",
+    "source": "project/references/independent-analysis/SKILL-COMPARISON.md",
+    "sha256": "75486a264b6d3157c159ce76550c514ea9a1131b778eaabf3b7b059e9316e6c5",
+    "role": "unaltered research snapshot; current SKILL.md controls operation"
+  }
+]

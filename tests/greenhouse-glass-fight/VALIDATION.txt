@@ -1,0 +1,18 @@
+Prompt preflight record
+======================
+
+Target command:
+python3 scripts/validate_prompt.py tests/greenhouse-glass-fight/PROMPT.txt --seconds 10
+
+Actual validator output:
+OK format: full blocks
+OK timeline 0s -> 10s, 10 ranges
+OK characters: 10445
+0 error(s), 0 warning(s)
+
+Note: the validator's 10 parsed ranges include the nine SHOT ranges plus the AUDIO silence range. It checks structure and parsed timing only; it does not evaluate choreography or predict generated quality.
+
+Independent shot-boundary check:
+shots=9; coverage=0.00–10.00s; gaps=0; overlaps=0; PASS
+
+No video generation or credit use occurred.
